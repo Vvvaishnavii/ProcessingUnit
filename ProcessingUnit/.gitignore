@@ -1,0 +1,29 @@
+.vs/
+
+# Gradle and build caches
+.gradle/
+build/
+.gradle/
+**/.gradle/
+**/build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Unity/Visual Studio temp files
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Other
+*.apk
+*.keystore
